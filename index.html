@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MTG Guild Colors</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <script src="js/guilds.js"></script>
+
+  <script src="js/app.js"></script>
+
+  <script>
+
+    window.onload = () => {
+
+      const list = document.getElementById("guildList");
+
+      if (typeof jQuery === "undefined") {
+
+        list.textContent = "jQuery did not load. Check your internet connection.";
+
+      } else if (typeof getAllGuildsAPI === "undefined") {
+
+        list.textContent = "Problem with js/guilds.js. Check its name and folder, paste its code again and save.";
+
+      } else if (typeof setUp === "undefined") {
+
+        list.textContent = "Problem with js/app.js. Check its name and folder, paste its code again and save.";
+
+      }
+
+    };
+
+    document.addEventListener("error", (event) => {
+
+      if (event.target.tagName === "IMG") {
+
+        showMessage("The symbol pictures are missing. Put the images folder next to index.html.", "error");
+
+      }
+
+    }, true);
+
+  </script>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>MTG Guild Colors</h1>
+
+    <p>Click a guild symbol to see its pro, its con and how it plays.</p>
+
+  </header>
+
+  <div class="stripe">
+
+    <div class="White"></div>
+
+    <div class="Blue"></div>
+
+    <div class="Black"></div>
+
+    <div class="Red"></div>
+
+    <div class="Green"></div>
+
+  </div>
+
+  <div id="message"></div>
+
+  <div id="addArea">
+
+    <button id="showAdd">Add a guild</button>
+
+    <div id="addForm">
+
+      <h2>New guild</h2>
+
+      <label>Name <input type="text" class="nameBox" maxlength="20"></label>
+
+      <label>Color 1 <select class="color1Box"></select></label>
+
+      <label>Color 2 <select class="color2Box"></select></label>
+
+      <label>Pro <textarea class="proBox" maxlength="200"></textarea></label>
+
+      <label>Con <textarea class="conBox" maxlength="200"></textarea></label>
+
+      <label>How it plays <textarea class="playstyleBox" maxlength="200"></textarea></label>
+
+      <button id="addButton">Add guild</button>
+
+      <button id="cancelAdd">Cancel</button>
+
+    </div>
+
+  </div>
+
+  <div id="guildList"></div>
+
+  <footer>
+
+    <p>CIT 215 final project by Dom Mussoni. I love MTG. It's been my favorite hobby for years, so I will use it in any project or writing when I get the chance.</p>
+
+  </footer>
+
+</body>
+
+</html>
