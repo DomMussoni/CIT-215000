@@ -1,0 +1,363 @@
+html {
+
+  color-scheme: light;
+
+}
+
+body {
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  color: #222;
+
+  background: #ebe8e0;
+
+}
+
+header {
+
+  padding: 15px;
+
+  background: #222;
+
+  color: white;
+
+  text-align: center;
+
+}
+
+.stripe {
+
+  display: flex;
+
+  height: 12px;
+
+}
+
+.stripe div {
+
+  flex: 1;
+
+}
+
+.White { background: #f1e7b0; }
+
+.Blue { background: #1d6fb8; }
+
+.Black { background: #3b3b3b; }
+
+.Red { background: #c0392b; }
+
+.Green { background: #2e7d32; }
+
+#message {
+
+  display: none;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1;
+
+  padding: 12px;
+
+  text-align: center;
+
+  font-weight: bold;
+
+}
+
+.added { background: #c8e6c9; }
+
+.updated { background: #bbdefb; }
+
+.deleted { background: #ffcdd2; }
+
+.error { background: #ffe0b2; }
+
+#addArea {
+
+  box-sizing: border-box;
+
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  padding: 18px 15px 0;
+
+  text-align: center;
+
+}
+
+#showAdd {
+
+  padding: 8px 18px;
+
+  color: white;
+
+  background: #222;
+
+  border: 0;
+
+  border-radius: 4px;
+
+  font-size: 16px;
+
+}
+
+#showAdd:hover {
+
+  background: #555;
+
+}
+
+#addForm {
+
+  display: none;
+
+  box-sizing: border-box;
+
+  margin-top: 12px;
+
+  padding: 14px 18px;
+
+  text-align: left;
+
+  background: white;
+
+  border: 2px solid #222;
+
+  border-radius: 8px;
+
+}
+
+#guildList {
+
+  display: grid;
+
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+
+  grid-auto-flow: dense;
+
+  gap: 12px;
+
+  box-sizing: border-box;
+
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  padding: 20px 15px;
+
+}
+
+.guild {
+
+  display: contents;
+
+}
+
+.pick {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  padding: 12px 6px;
+
+  background: white;
+
+  color: #222;
+
+  border: 2px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+}
+
+.pick:hover {
+
+  border-color: #888;
+
+}
+
+.pick.open {
+
+  border-color: #222;
+
+  box-shadow: 0 0 0 1px #222;
+
+}
+
+.pick img {
+
+  width: 80px;
+
+  height: 80px;
+
+}
+
+.blank {
+
+  display: flex;
+
+  box-sizing: border-box;
+
+  width: 80px;
+
+  height: 80px;
+
+  overflow: hidden;
+
+  border: 2px solid #222;
+
+  border-radius: 50%;
+
+}
+
+.blank span {
+
+  flex: 1;
+
+}
+
+.name {
+
+  margin-top: 6px;
+
+  font-weight: bold;
+
+  overflow-wrap: anywhere;
+
+}
+
+.colors {
+
+  margin-top: 2px;
+
+  font-size: 13px;
+
+  color: #555;
+
+}
+
+.info {
+
+  display: none;
+
+  grid-column: 1 / -1;
+
+  padding: 14px 18px;
+
+  background: white;
+
+  border: 2px solid #222;
+
+  border-radius: 8px;
+
+}
+
+.info h2,
+
+#addForm h2 {
+
+  margin: 0 0 10px;
+
+}
+
+.info h2,
+
+.info p {
+
+  overflow-wrap: anywhere;
+
+}
+
+.pro b { color: #2e7d32; }
+
+.con b { color: #c0392b; }
+
+label {
+
+  display: block;
+
+  max-width: 600px;
+
+  margin-bottom: 10px;
+
+}
+
+input,
+
+select,
+
+textarea {
+
+  display: block;
+
+  box-sizing: border-box;
+
+  width: 100%;
+
+  margin-top: 3px;
+
+  padding: 6px;
+
+  font-family: Arial, sans-serif;
+
+  color: #222;
+
+  background: white;
+
+}
+
+button {
+
+  padding: 6px 12px;
+
+  font-family: Arial, sans-serif;
+
+  cursor: pointer;
+
+}
+
+.info button,
+
+#addForm button {
+
+  color: #222;
+
+  background: #f0f0f0;
+
+  border: 1px solid #999;
+
+  border-radius: 4px;
+
+}
+
+footer {
+
+  padding: 20px;
+
+  text-align: center;
+
+  font-size: 12px;
+
+}
+
+@media (max-width: 700px) {
+
+  #guildList {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  }
+
+}
